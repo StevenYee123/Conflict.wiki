@@ -63,3 +63,18 @@
 * `channel_id` references `channels`
 * index on `author_id`
 * index on `channel_id`
+
+## `dm_memberships`
+|     Column Name    | Data Type  |           Details               |
+|--------------------|------------|---------------------------------|
+| `id`               |  integer   | not null, primary key           |
+| `user1_id`         |  integer   | not null, indexed, foreign key  |
+| `user2_id`         |  integer   | not null, indexed, foreign key  |
+| `server_id`        |  integer   | not null, indexed, foreign key  |
+| `created_at`       |  datetime  | not null                        |
+| `updated_at`       |  datetime  | not null                        |
+* `user1_id` and `user2_id` references `users`
+* `server_id` references `server`
+* index on `user1_id`
+* index on `user2_id`
+* index on `server_id`
