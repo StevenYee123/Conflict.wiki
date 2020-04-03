@@ -11,11 +11,16 @@ Component Organization:
        * `loginForm`
     * `/signup`
        * `signupForm`
-
-    * `/channels`
+    * `/servers`
+       * `ServersIndex`
+    * `/servers/:id`
+       * `ServersShow`
+    * `/servers/:id/channels`
        * `ChannelsIndex`
-    * `/messages`
-       * `messagesIndex`
+          * `/channels/:id`
+             * `ChannelsShow`
+          * `channels/:id/messages`
+             * `messagesIndex`
     * `/dm_message`
        * `DmMessageIndex`
     * `/users`
